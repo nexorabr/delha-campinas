@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Dêlha Confeitaria · Cambuí, Campinas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--verde:#16302a;--verde2:#0e201c;--cobre:#c27a52;--cobre-e:#8a4a28;--azul:#2f3f6e;--creme:#f6efe3;--papel:#ebe0cd;--tx:#1b1a17}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Hanken Grotesk',system-ui,sans-serif;background:var(--creme);color:var(--tx);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:600;line-height:1}
+a{color:inherit}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:64px 0}
+.rot{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:14px;display:block}
+.rot.c{color:var(--cobre-e)}.rot.d{color:#e9a27a}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--cobre);color:#1b0f08;font-weight:700;text-decoration:none;border:2px solid #1b0f08;box-shadow:4px 4px 0 #1b0f08;font-size:1rem}
+.btn.l{background:transparent;color:var(--creme);border-color:var(--creme);box-shadow:none}
+/* topo */
+.topo{background:var(--verde);color:var(--creme);padding:0}
+.topo .g{display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto{order:-1;background:#16302a}
+.topo .foto img{width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:50% 40%}
+.topo .tx{padding:34px 20px 52px}
+.marca{font-size:.85rem;letter-spacing:.3em;text-transform:uppercase;font-weight:700;color:#e9a27a;margin-bottom:18px}
+.topo h1{font-size:clamp(2.9rem,13vw,5.4rem);font-weight:600}
+.topo h1 em{font-style:italic;color:#e9a27a}
+.topo p.lead{margin:20px 0 28px;max-width:34ch;font-size:1.1rem;color:#e6dcc9}
+.topo .bt{display:flex;flex-wrap:wrap;gap:14px}
+.nav{display:none}
+/* faixa */
+.faixa{background:var(--cobre);color:#1b0f08;padding:16px 0;font-weight:700;text-align:center;font-size:1rem}
+.faixa b{font-family:Cormorant,serif;font-size:1.7rem;margin-right:6px}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(2.3rem,9vw,3.6rem);margin-bottom:12px}
+.vit .sub{max-width:46ch;margin-bottom:34px;color:#4a443a}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.card{background:#fff;border:2px solid var(--verde);box-shadow:6px 6px 0 var(--cobre);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/4.2;overflow:hidden;background:var(--papel)}
+.card img{width:100%;height:100%;object-fit:cover}
+.card .in{padding:20px 20px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:1.9rem}
+.card p{font-size:.98rem;color:#4a443a;flex:1}
+.card .btn{min-height:48px;box-shadow:3px 3px 0 #1b0f08;align-self:flex-start}
+/* casa */
+.casa{background:var(--azul);color:var(--creme);padding:0}
+.casa .g{display:grid;grid-template-columns:minmax(0,1fr)}
+.casa .pic img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.casa .tx{padding:48px 20px 56px}
+.casa p{margin-top:14px;max-width:46ch;color:#dde2f0}
+.casa .rot{color:#f0b58f}
+/* frase */
+.frase{background:var(--papel);text-align:center;padding:72px 0}
+.frase p{font-family:Cormorant,serif;font-size:clamp(2rem,8vw,3.4rem);line-height:1.1;font-weight:600;max-width:20ch;margin-inline:auto;color:var(--verde)}
+/* galeria */
+.gal .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+.gal .gr .pic{aspect-ratio:3/4;overflow:hidden;border:2px solid var(--verde)}
+.gal .gr .pic.w2{grid-column:1/-1;aspect-ratio:16/10}
+.gal img{width:100%;height:100%;object-fit:cover}
+/* dep */
+.dep{background:var(--verde);color:var(--creme)}
+.dep ul{list-style:none;padding:0;display:grid;gap:22px;margin-top:28px}
+.dep li{border:2px solid #e9a27a;padding:26px 22px}
+.dep .st{color:#f0b58f;letter-spacing:.2em;font-size:1.05rem}
+.dep blockquote{margin:12px 0 14px;font-size:1.05rem;color:#efe6d4}
+.dep cite{font-style:normal;font-weight:700;font-size:.9rem;color:#f0b58f}
+/* pedido */
+.ped{background:var(--papel)}
+.ped form{margin-top:26px;background:#fff;border:2px solid var(--verde);box-shadow:6px 6px 0 var(--azul);padding:24px 20px;display:grid;gap:18px}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;min-width:0}
+.ped legend{font-family:Cormorant,serif;font-size:1.6rem;font-weight:700;margin-bottom:8px}
+.ped fieldset label{display:flex;align-items:center;padding:0 16px;border:2px solid var(--verde);background:var(--creme);font-weight:500}
+.ped fieldset label:has(input[type=checkbox]:checked){background:var(--verde);color:var(--creme)}
+.ped label:has(:focus-visible){outline:3px solid var(--cobre);outline-offset:2px}
+.ped input[type=text]{border:2px solid var(--verde);padding:0 14px;background:var(--creme);font-family:inherit;color:var(--tx)}
+.ped [data-msg]{font-size:.95rem;background:var(--creme);padding:14px;border-left:4px solid var(--cobre)}
+.ped .btn{width:100%}
+/* dúvidas */
+.duv details{border-bottom:2px solid var(--verde)}
+.duv summary{font-weight:700;padding:14px 0;font-size:1.05rem}
+.duv details p{padding:0 0 18px;color:#4a443a;max-width:60ch}
+.duv .lista{margin-top:20px}
+/* horario */
+.hor{background:var(--verde2);color:var(--creme)}
+.hor .g{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+.hor ul{list-style:none;padding:0;margin-top:20px}
+.hor li{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #35504a}
+.hor .end{font-size:1.15rem;color:#efe6d4;margin:18px 0 26px}
+.rod{background:var(--verde2);color:#b9ae9a;text-align:center;font-size:.85rem;padding:26px 20px 110px;border-top:1px solid #35504a}
+/* fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1)}
+.fixo.on{transform:none}
+.fixo .btn{width:100%}
+@media(min-width:900px){
+ section{padding:96px 0}.w{width:min(1120px,100% - 80px)}
+ .topo .g{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:760px}
+ .topo .foto{order:2}.topo .foto img{height:100%;aspect-ratio:auto;min-height:760px}
+ .topo .tx{padding:100px 40px 100px max(40px,calc((100vw - 1120px)/2));align-self:center}
+ .cards{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .card{grid-column:span 2}.card:nth-child(4){grid-column:2/span 2}.card:nth-child(5){grid-column:4/span 2}
+ .card .pic{aspect-ratio:1}
+ .casa .g{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.casa .pic img{height:100%;aspect-ratio:auto}
+ .casa .tx{padding:90px max(40px,calc((100vw - 1120px)/2)) 90px 60px;align-self:center}
+ .gal .gr{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .gr .pic.w2{grid-column:span 2;aspect-ratio:auto}
+ .dep ul{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hor .g{grid-template-columns:1fr 1fr}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="topo"><div class="g">
+ <div class="foto" data-abre="0"><img src="img/hero.jpg" width="1000" height="1333" alt="Bolo de casamento branco com flores de açúcar azuis, na Dêlha Confeitaria"></div>
+ <div class="tx">
+  <p class="marca" data-abre="1">Confeitaria e café · Cambuí</p>
+  <h1 data-abre="2">Dêlha,<br><em>feita à mão</em><br>em Campinas.</h1>
+  <p class="lead" data-abre="3">Bolo de casamento, doce folhado com frutas, café e bebidas geladas. Veja, escolha e peça pelo WhatsApp.</p>
+  <div class="bt" data-abre="4" data-cta-topo><a class="btn" data-btn href="https://wa.me/5519999910308?text=Oi%2C%20D%C3%AAlha%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Pedir pelo WhatsApp</a><a class="btn l" data-btn href="#vitrine">Ver a vitrine</a></div>
+ </div></div></header>
+<div class="faixa"><b>4,4</b> nota no Google · 330 avaliações</div>
+
+<section class="vit" id="vitrine"><div class="w">
+ <span class="rot c">A vitrine</span><h2>O que sai da cozinha</h2>
+ <p class="sub">Toque em pedir e a mensagem já vai pronta para o WhatsApp. Os valores a gente passa na conversa.</p>
+ <div class="cards">
+  <article class="card"><div class="pic"><img src="img/bolo.jpg" width="1000" height="1000" alt="Bolo de casamento com flores de açúcar" loading="lazy"></div><div class="in"><h3>Bolo</h3><p>Bolo de casamento com flores de açúcar azuis, como o da foto. Pergunte no WhatsApp.</p><a class="btn" data-btn href="https://wa.me/5519999910308?text=Oi%2C%20D%C3%AAlha%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20bolo.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir</a></div></article>
+  <article class="card"><div class="pic"><img src="img/folhado.jpg" width="1000" height="1000" alt="Doce folhado com creme, morangos e mirtilos" loading="lazy"></div><div class="in"><h3>Doce folhado com frutas</h3><p>Massa folhada com creme, morangos e mirtilos.</p><a class="btn" data-btn href="https://wa.me/5519999910308?text=Oi%2C%20D%C3%AAlha%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20doce%20folhado%20com%20frutas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir</a></div></article>
+  <article class="card"><div class="pic"><img src="img/cafe.jpg" width="1000" height="1000" alt="Copo de café com canela e a marca Dêlha" loading="lazy"></div><div class="in"><h3>Café</h3><p>Servido no copo com a marca Dêlha.</p><a class="btn" data-btn href="https://wa.me/5519999910308?text=Oi%2C%20D%C3%AAlha%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20caf%C3%A9.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir</a></div></article>
+  <article class="card"><div class="pic"><img src="img/gelados.jpg" width="1000" height="1000" alt="Dois copos de bebida gelada com a marca Dêlha" loading="lazy"></div><div class="in"><h3>Bebidas geladas</h3><p>Verde com frutas vermelhas e café com leite gelado, no copo da casa.</p><a class="btn" data-btn href="https://wa.me/5519999910308?text=Oi%2C%20D%C3%AAlha%21%20Vim%20pelo%20site%20e%20quero%20pedir%20bebidas%20geladas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir</a></div></article>
+  <article class="card"><div class="pic"><img src="img/brownie.jpg" width="1000" height="1000" alt="Brownie com calda de chocolate" loading="lazy"></div><div class="in"><h3>Brownie</h3><p>Brownie com calda de chocolate na caixinha da casa.</p><a class="btn" data-btn href="https://wa.me/5519999910308?text=Oi%2C%20D%C3%AAlha%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20brownie.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir</a></div></article>
+
+ </div></div></section>
+
+<section class="casa"><div class="g">
+ <div class="pic" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" width="1200" height="675" alt="Fachada de tijolos com hera e o letreiro Dêlha Confeitaria" loading="lazy"></div></div>
+ <div class="tx"><span class="rot">A casa</span><h2>Tijolo, hera e uma porta aberta</h2>
+ <p>A Dêlha fica na Rua dos Bandeirantes, 693, no Cambuí. Por dentro tem um salão coberto e um espaço ao ar livre.</p>
+ <p>Terça a sábado, das 9h30 às 18h.</p></div>
+</div></section>
+
+<div class="frase"><div class="w"><p data-palavras>Café, doce e bolo na mesma casa de tijolo.</p></div></div>
+
+<section class="gal"><div class="w"><span class="rot c">Por dentro e de perto</span><h2>Um pouco da casa</h2>
+ <div class="gr">
+  <div class="pic w2"><img src="img/g-balcao.jpg" width="950" height="688" alt="Salão da Dêlha com balcão de madeira ao fundo e mesas" loading="lazy"></div>
+  <div class="pic"><img src="img/g-prateleira.jpg" width="600" height="788" alt="Prateleiras e plantas no salão" loading="lazy"></div>
+  <div class="pic"><img src="img/g-base.jpg" width="1100" height="590" alt="Base de cobre do bolo sobre a mesa de madeira" loading="lazy"></div>
+  <div class="pic w2"><img src="img/g-lanche.jpg" width="1000" height="1000" alt="Lanche embrulhado e bebida de canudo com a marca Dêlha" loading="lazy"></div>
+ </div></div></section>
+
+<section class="dep"><div class="w"><span class="rot d">No Google</span><h2>Quem deu 5 estrelas</h2>
+ <ul>
+  <li data-entra="sobe"><div class="st" aria-hidden="true">★★★★★</div><blockquote>“Ambiente é bem bonito. Gostei bastante do que pedi, cookie bem recheado, o sorvete tem um sabor diferente com a farofinha e o café gelado estava mt boa tbm”</blockquote><cite>Fernanda E. · no Google</cite></li>
+  <li><div class="st" aria-hidden="true">★★★★★</div><blockquote>“Gostei muito! Lugar agradável com um salão pequeno coberto e um espaço maior ao ar livre. Pedimos o pain au chocolat e a chôux (creme, maracujá e côco), ambos estavam muito bons. Para beber, o caramel latte estava muito saboroso também.”</blockquote><cite>Carlos A. · no Google</cite></li>
+  <li data-entra="sobe"><div class="st" aria-hidden="true">★★★★★</div><blockquote>“Tudo que pedimos estava sensacional! Bebidas deliciosas e diferentes, a choux muito equilibrada, bagel com bacon crocantezinho e o croissant simplesmente incrível, entrou pra lista dos melhores que já comemos.”</blockquote><cite>Larissa F. · no Google</cite></li>
+ </ul></div></section>
+
+<section class="ped" id="pedido"><div class="w"><span class="rot c">Monte o pedido</span><h2>O que vai hoje?</h2>
+ <form data-pedido="5519999910308" data-oi="Oi, Dêlha! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>Marque o que quiser</legend>
+   <label><input type="checkbox" value="um bolo">Bolo</label>
+   <label><input type="checkbox" value="um doce folhado com frutas" checked>Doce folhado com frutas</label>
+   <label><input type="checkbox" value="um café">Café</label>
+   <label><input type="checkbox" value="bebidas geladas">Bebidas geladas</label>
+   <label><input type="checkbox" value="um brownie">Brownie</label>
+  </fieldset>
+  <div><label for="det" style="font-weight:700;display:block;margin-bottom:8px">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"></div>
+  <p data-msg aria-live="polite">Oi, Dêlha! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5519999910308?text=Oi%2C%20D%C3%AAlha%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form></div></section>
+
+<section class="duv"><div class="w"><span class="rot c">Dúvidas</span><h2>Antes de pedir</h2>
+ <div class="lista">
+  <details><summary>Como faço meu pedido?</summary><p>Escolha na vitrine ou no monte o pedido e envie pelo WhatsApp. A mensagem já vai escrita.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa. Pergunte no WhatsApp.</p></details>
+  <details><summary>Fazem bolo de casamento?</summary><p>A foto do topo é de um bolo de casamento da casa. Para encomendar o seu, pergunte no WhatsApp.</p></details>
+  <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+  <details><summary>Dá para ir até aí?</summary><p>Dá. A Dêlha fica na Rua dos Bandeirantes, 693, no Cambuí, em Campinas, e tem salão coberto e espaço ao ar livre.</p></details>
+  <details><summary>Que dias vocês abrem?</summary><p>De terça a sábado, das 9h30 às 18h. Segunda e domingo fechado.</p></details>
+ </div></div></section>
+
+<section class="hor"><div class="w g"><div><span class="rot d">Horário</span><h2>Terça a sábado</h2>
+ <ul><li><span>Segunda</span><span>Fechado</span></li><li><span>Terça a sábado</span><span>9h30 às 18h</span></li><li><span>Domingo</span><span>Fechado</span></li></ul></div>
+ <div><span class="rot d">Endereço</span><h2>No Cambuí</h2><p class="end">R. dos Bandeirantes, 693 · Cambuí<br>Campinas · SP · 13024-011</p><a class="btn" data-btn href="https://wa.me/5519999910308?text=Oi%2C%20D%C3%AAlha%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Chamar no WhatsApp</a></div></div></section>
+<footer class="rod">Dêlha Confeitaria · Campinas, SP</footer>
+<div class="fixo" id="fixo"><a class="btn" data-btn href="https://wa.me/5519999910308?text=Oi%2C%20D%C3%AAlha%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Pedir pelo WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script>
+</body></html>
